@@ -4,104 +4,104 @@
     "lon": 125.7625,
     "capital": "Pyongyang",
     "brightness": 1,
-    "lastSeenAt": 1796707822719
+    "lastSeenAt": 1796711997801
   },
   "South Korea": {
     "lat": 37.5665,
     "lon": 126.978,
     "capital": "Seoul",
     "brightness": 1,
-    "lastSeenAt": 1796707822719
+    "lastSeenAt": 1796711997801
   },
   "Japan": {
     "lat": 35.6762,
     "lon": 139.6503,
     "capital": "Tokyo",
     "brightness": 1,
-    "lastSeenAt": 1796707822719
+    "lastSeenAt": 1796711997801
   },
   "Russia": {
     "lat": 55.7558,
     "lon": 37.6173,
     "capital": "Moscow",
     "brightness": 1,
-    "lastSeenAt": 1796707822719
+    "lastSeenAt": 1796711997801
   },
   "Ukraine": {
     "lat": 50.4501,
     "lon": 30.5234,
     "capital": "Kyiv",
     "brightness": 1,
-    "lastSeenAt": 1796707822719
+    "lastSeenAt": 1796711997801
   },
   "United Kingdom": {
     "lat": 51.5072,
     "lon": -0.1276,
     "capital": "London",
     "brightness": 1,
-    "lastSeenAt": 1796707822719
+    "lastSeenAt": 1796711997801
   },
   "Iran": {
     "lat": 35.6892,
     "lon": 51.389,
     "capital": "Tehran",
     "brightness": 1,
-    "lastSeenAt": 1796707822719
+    "lastSeenAt": 1796711997801
   },
   "Central African Republic": {
     "lat": 4.3947,
     "lon": 18.5582,
     "capital": "Bangui",
     "brightness": 1,
-    "lastSeenAt": 1796707822719
+    "lastSeenAt": 1796711997801
   },
   "Yemen": {
     "lat": 15.3694,
     "lon": 44.191,
     "capital": "Sanaa",
     "brightness": 1,
-    "lastSeenAt": 1796707822719
+    "lastSeenAt": 1796711997801
   },
   "Saudi Arabia": {
     "lat": 24.7136,
     "lon": 46.6753,
     "capital": "Riyadh",
     "brightness": 1,
-    "lastSeenAt": 1796707822719
+    "lastSeenAt": 1796711997801
   },
   "Palestine": {
     "lat": 31.9038,
     "lon": 35.2034,
     "capital": "Ramallah",
     "brightness": 1,
-    "lastSeenAt": 1796707822719
+    "lastSeenAt": 1796711997801
   },
   "Niger": {
     "lat": 13.5127,
     "lon": 2.1126,
     "capital": "Niamey",
     "brightness": 1,
-    "lastSeenAt": 1796707822719
+    "lastSeenAt": 1796711997801
   },
   "United States": {
     "lat": 38.9072,
     "lon": -77.0369,
     "capital": "Washington, D.C.",
     "brightness": 1,
-    "lastSeenAt": 1796707822719
+    "lastSeenAt": 1796711997801
   },
   "Israel": {
     "lat": 31.7683,
     "lon": 35.2137,
     "capital": "Jerusalem",
     "brightness": 1,
-    "lastSeenAt": 1796707822719
+    "lastSeenAt": 1796711997801
   },
   "Egypt": {
     "lat": 30.0444,
     "lon": 31.2357,
     "capital": "Cairo",
-    "brightness": 0.7290000000000001,
+    "brightness": 0.6561000000000001,
     "lastSeenAt": 1796615447475
   },
   "Pakistan": {
@@ -109,132 +109,132 @@
     "lon": 73.0479,
     "capital": "Islamabad",
     "brightness": 1,
-    "lastSeenAt": 1796707822719
+    "lastSeenAt": 1796711997801
   },
   "Afghanistan": {
     "lat": 34.5553,
     "lon": 69.2075,
     "capital": "Kabul",
     "brightness": 1,
-    "lastSeenAt": 1796707822719
+    "lastSeenAt": 1796711997801
   },
   "India": {
     "lat": 28.6139,
     "lon": 77.209,
     "capital": "New Delhi",
     "brightness": 1,
-    "lastSeenAt": 1796707822719
+    "lastSeenAt": 1796711997801
   },
   "Australia": {
     "lat": -35.2809,
     "lon": 149.13,
     "capital": "Canberra",
     "brightness": 1,
-    "lastSeenAt": 1796707822719
+    "lastSeenAt": 1796711997801
   },
   "Peru": {
     "lat": -12.0464,
     "lon": -77.0428,
     "capital": "Lima",
     "brightness": 1,
-    "lastSeenAt": 1796707822719
+    "lastSeenAt": 1796711997801
   },
   "China": {
     "lat": 39.9042,
     "lon": 116.4074,
     "capital": "Beijing",
     "brightness": 1,
-    "lastSeenAt": 1796707822719
+    "lastSeenAt": 1796711997801
   },
   "South Africa": {
     "lat": -25.7479,
     "lon": 28.2293,
     "capital": "Pretoria",
     "brightness": 1,
-    "lastSeenAt": 1796707822719
+    "lastSeenAt": 1796711997801
   },
   "France": {
     "lat": 48.8566,
     "lon": 2.3522,
     "capital": "Paris",
     "brightness": 1,
-    "lastSeenAt": 1796707822719
+    "lastSeenAt": 1796711997801
   },
   "Taiwan": {
     "lat": 25.033,
     "lon": 121.5654,
     "capital": "Taipei",
     "brightness": 1,
-    "lastSeenAt": 1796707822719
+    "lastSeenAt": 1796711997801
   },
   "Mali": {
     "lat": 12.6392,
     "lon": -8.0029,
     "capital": "Bamako",
     "brightness": 1,
-    "lastSeenAt": 1796707822719
+    "lastSeenAt": 1796711997801
   },
   "Sudan": {
     "lat": 15.5007,
     "lon": 32.5599,
     "capital": "Khartoum",
     "brightness": 1,
-    "lastSeenAt": 1796707822719
+    "lastSeenAt": 1796711997801
   },
   "Turkey": {
     "lat": 39.9334,
     "lon": 32.8597,
     "capital": "Ankara",
     "brightness": 1,
-    "lastSeenAt": 1796707822719
+    "lastSeenAt": 1796711997801
   },
   "Bangladesh": {
     "lat": 23.8103,
     "lon": 90.4125,
     "capital": "Dhaka",
     "brightness": 1,
-    "lastSeenAt": 1796707822719
+    "lastSeenAt": 1796711997801
   },
   "Germany": {
     "lat": 52.52,
     "lon": 13.405,
     "capital": "Berlin",
     "brightness": 1,
-    "lastSeenAt": 1796707822719
+    "lastSeenAt": 1796711997801
   },
   "Nigeria": {
     "lat": 9.0765,
     "lon": 7.3986,
     "capital": "Abuja",
     "brightness": 1,
-    "lastSeenAt": 1796707822719
+    "lastSeenAt": 1796711997801
   },
   "Philippines": {
     "lat": 14.5995,
     "lon": 120.9842,
     "capital": "Manila",
     "brightness": 1,
-    "lastSeenAt": 1796707822719
+    "lastSeenAt": 1796711997801
   },
   "Indonesia": {
     "lat": -6.2088,
     "lon": 106.8456,
     "capital": "Jakarta",
-    "brightness": 0.9,
+    "brightness": 0.81,
     "lastSeenAt": 1796699793471
   },
   "Argentina": {
     "lat": -34.6037,
     "lon": -58.3816,
     "capital": "Buenos Aires",
-    "brightness": 0.6561000000000001,
+    "brightness": 0.5904900000000002,
     "lastSeenAt": 1796607892585
   },
   "Libya": {
     "lat": 32.8872,
     "lon": 13.1913,
     "capital": "Tripoli",
-    "brightness": 0.5904900000000002,
+    "brightness": 0.5314410000000002,
     "lastSeenAt": 1796598098919
   },
   "Democratic Republic of the Congo": {
@@ -242,13 +242,13 @@
     "lon": 15.2663,
     "capital": "Kinshasa",
     "brightness": 1,
-    "lastSeenAt": 1796707822719
+    "lastSeenAt": 1796711997801
   },
   "Zimbabwe": {
     "lat": -17.8252,
     "lon": 31.0335,
     "capital": "Harare",
-    "brightness": 0.9,
+    "brightness": 0.81,
     "lastSeenAt": 1796699793471
   },
   "Thailand": {
@@ -256,13 +256,13 @@
     "lon": 100.5018,
     "capital": "Bangkok",
     "brightness": 1,
-    "lastSeenAt": 1796707822719
+    "lastSeenAt": 1796711997801
   },
   "Lebanon": {
     "lat": 33.8938,
     "lon": 35.5018,
     "capital": "Beirut",
-    "brightness": 0.6561000000000001,
+    "brightness": 0.5904900000000002,
     "lastSeenAt": 1796607892585
   },
   "Somalia": {
@@ -270,13 +270,13 @@
     "lon": 45.3182,
     "capital": "Mogadishu",
     "brightness": 1,
-    "lastSeenAt": 1796707822719
+    "lastSeenAt": 1796711997801
   },
   "Nepal": {
     "lat": 27.7172,
     "lon": 85.324,
     "capital": "Kathmandu",
-    "brightness": 0.7290000000000001,
+    "brightness": 0.6561000000000001,
     "lastSeenAt": 1796615447475
   },
   "Colombia": {
@@ -284,20 +284,20 @@
     "lon": -74.0721,
     "capital": "Bogota",
     "brightness": 1,
-    "lastSeenAt": 1796707822719
+    "lastSeenAt": 1796711997801
   },
   "Syria": {
     "lat": 33.5138,
     "lon": 36.2765,
     "capital": "Damascus",
-    "brightness": 0.6561000000000001,
+    "brightness": 0.5904900000000002,
     "lastSeenAt": 1796607892585
   },
   "Ecuador": {
     "lat": -0.1807,
     "lon": -78.4678,
     "capital": "Quito",
-    "brightness": 0.7290000000000001,
+    "brightness": 0.6561000000000001,
     "lastSeenAt": 1796615447475
   },
   "Brazil": {
@@ -305,20 +305,20 @@
     "lon": -47.9218,
     "capital": "Brasilia",
     "brightness": 1,
-    "lastSeenAt": 1796707822719
+    "lastSeenAt": 1796711997801
   },
   "Myanmar": {
     "lat": 19.7633,
     "lon": 96.0785,
     "capital": "Naypyidaw",
     "brightness": 1,
-    "lastSeenAt": 1796707822719
+    "lastSeenAt": 1796711997801
   },
   "Cuba": {
     "lat": 23.1136,
     "lon": -82.3666,
     "capital": "Havana",
-    "brightness": 0.7290000000000001,
+    "brightness": 0.6561000000000001,
     "lastSeenAt": 1796615447475
   },
   "Jordan": {
@@ -326,20 +326,20 @@
     "lon": 35.9284,
     "capital": "Amman",
     "brightness": 1,
-    "lastSeenAt": 1796707822719
+    "lastSeenAt": 1796711997801
   },
   "Sri Lanka": {
     "lat": 6.9271,
     "lon": 79.8612,
     "capital": "Colombo",
-    "brightness": 1,
+    "brightness": 0.9,
     "lastSeenAt": 1796707822719
   },
   "Georgia": {
     "lat": 41.7151,
     "lon": 44.8271,
     "capital": "Tbilisi",
-    "brightness": 0.47829690000000014,
+    "brightness": 0.43046721000000016,
     "lastSeenAt": 1796583389527
   },
   "New Zealand": {
@@ -347,34 +347,34 @@
     "lon": 174.7762,
     "capital": "Wellington",
     "brightness": 1,
-    "lastSeenAt": 1796707822719
+    "lastSeenAt": 1796711997801
   },
   "Burkina Faso": {
     "lat": 12.3714,
     "lon": -1.5197,
     "capital": "Ouagadougou",
     "brightness": 1,
-    "lastSeenAt": 1796707822719
+    "lastSeenAt": 1796711997801
   },
   "Ethiopia": {
     "lat": 9.03,
     "lon": 38.74,
     "capital": "Addis Ababa",
     "brightness": 1,
-    "lastSeenAt": 1796707822719
+    "lastSeenAt": 1796711997801
   },
   "Malawi": {
     "lat": -13.9626,
     "lon": 33.7741,
     "capital": "Lilongwe",
     "brightness": 1,
-    "lastSeenAt": 1796707822719
+    "lastSeenAt": 1796711997801
   },
   "Costa Rica": {
     "lat": 9.9281,
     "lon": -84.0907,
     "capital": "San Jose",
-    "brightness": 0.9,
+    "brightness": 0.81,
     "lastSeenAt": 1796699793471
   },
   "Fiji": {
@@ -382,13 +382,34 @@
     "lon": 178.4419,
     "capital": "Suva",
     "brightness": 1,
-    "lastSeenAt": 1796707822719
+    "lastSeenAt": 1796711997801
   },
   "Azerbaijan": {
     "lat": 40.4093,
     "lon": 49.8671,
     "capital": "Baku",
-    "brightness": 0.9,
+    "brightness": 0.81,
     "lastSeenAt": 1796699793471
+  },
+  "Chad": {
+    "lat": 12.1348,
+    "lon": 15.0557,
+    "capital": "N'Djamena",
+    "brightness": 1,
+    "lastSeenAt": 1796711997801
+  },
+  "Iraq": {
+    "lat": 33.3152,
+    "lon": 44.3661,
+    "capital": "Baghdad",
+    "brightness": 1,
+    "lastSeenAt": 1796711997801
+  },
+  "Vietnam": {
+    "lat": 21.0285,
+    "lon": 105.8542,
+    "capital": "Hanoi",
+    "brightness": 1,
+    "lastSeenAt": 1796711997801
   }
 }
